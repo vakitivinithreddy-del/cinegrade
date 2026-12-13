@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env.*
+
+# Large datasets
+data/images/
+
+# Downloaded AI models
+models/
+
+# IDE
+.vscode/
+**/__pycache__/
+*.py[cod]
