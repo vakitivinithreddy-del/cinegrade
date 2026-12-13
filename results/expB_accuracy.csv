@@ -1,0 +1,5 @@
+attribute,images_scored,accuracy,balanced_accuracy,majority_baseline,majority_class
+lighting,200,0.78,0.618,0.635,normal
+shot_scale,182,0.83,0.64,0.555,no_person
+depth_of_field,187,0.743,0.702,0.695,deep
+composition,200,0.42,0.346,0.415,other

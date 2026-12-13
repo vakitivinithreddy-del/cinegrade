@@ -1,0 +1,4 @@
+models/models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K/snapshots/1a25a446712ba5ee05982a381eed697ef9b435cf/open_clip_model.safetensors filter=lfs diff=lfs merge=lfs -text
+data/graded/** filter=lfs diff=lfs merge=lfs -text
+data/graded_embeddings.npy filter=lfs diff=lfs merge=lfs -text
+data/unsplash_lite/** filter=lfs diff=lfs merge=lfs -text

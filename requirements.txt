@@ -1,0 +1,12 @@
+# CineMatch - Python 3.10+ (CPU only, no GPU needed)
+opencv-python
+numpy
+pandas
+pillow
+streamlit
+ultralytics        # YOLOv8n person detector (shot scale, DoF, composition)
+open_clip_torch    # CLIP ViT-B/32 (mood, time of day, free-text search)
+torch
+matplotlib
+tqdm               # progress bars
+requests           # downloading the dataset

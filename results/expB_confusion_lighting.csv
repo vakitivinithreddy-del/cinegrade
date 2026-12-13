@@ -1,0 +1,5 @@
+lighting,low_key,high_key,normal,silhouette
+low_key,31,0,4,0
+high_key,0,15,12,0
+normal,15,4,108,0
+silhouette,1,1,7,2

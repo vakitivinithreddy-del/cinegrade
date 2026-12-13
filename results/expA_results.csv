@@ -1,0 +1,16 @@
+method,query,P@10,AP
+CineMatch,teal_orange,1.0,0.6975150704090108
+CLIP text only,teal_orange,0.4,0.27569671955325203
+CineMatch,warm_vintage,0.8,0.7040143552846156
+CLIP text only,warm_vintage,0.8,0.4679954596090406
+CineMatch,cool_blue,1.0,0.7375802721985144
+CLIP text only,cool_blue,0.2,0.22513096109880418
+CineMatch,bleach_bypass,1.0,0.8584749460026256
+CLIP text only,bleach_bypass,0.2,0.3425605400688738
+CineMatch,neutral,0.5,0.3327317816958686
+CLIP text only,neutral,0.4,0.2221332580012235
+Colour histogram,teal_orange,0.7105,0.5186075640122264
+Colour histogram,warm_vintage,0.619,0.4175747759085918
+Colour histogram,cool_blue,0.6365000000000001,0.44487293067870304
+Colour histogram,bleach_bypass,0.7045,0.4701572995124215
+Colour histogram,neutral,0.29100000000000004,0.24670154026262792
